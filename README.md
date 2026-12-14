@@ -1,11 +1,7 @@
 ## Hi there, I'm Jihee 👋🏻
 
 ## About Me
-I'm a software developer focused on practical web applications and responsive, user-friendly interfaces.
-
-My recent work includes a multilingual corporate website with a custom CMS and a household budgeting application. I enjoy connecting frontend experiences with backend workflows, databases and deployment.
-
-I'm also exploring AI-assisted features for everyday tools, with an emphasis on usability and privacy.
+I'm a software developer who enjoys building useful, user-friendly applications. I value clean code, thoughtful design and continuous learning.
 
 Reach me at [jiheecreates@gmail.com](mailto:jiheecreates@gmail.com).
 
@@ -40,7 +36,7 @@ Reach me at [jiheecreates@gmail.com](mailto:jiheecreates@gmail.com).
 ![Wix](https://img.shields.io/badge/-Wix-333333?style=flat&logo=wix&logoColor=white)
 
 ## Connect with Me
-[![Portfolio](https://img.shields.io/badge/Portfolio-4CAF50.svg?logo=appveyor&logoColor=white)](https://jihee.net) <br/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-4CAF50.svg?logo=appveyor&logoColor=white)](https://my-portfolio-website-kappa-eight.vercel.app) <br/>
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/j._.creates) <br/>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jihee-kim-8332731a9/) <br/>
 [![Gmail](https://img.shields.io/badge/-Gmail-red?style=flat-square&logo=gmail&logoColor=white&link)](mailto:jiheecreates@gmail.com) <br/>
