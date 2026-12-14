@@ -1,13 +1,15 @@
 ## Hi there, I'm Jihee 👋🏻
 
 ## About Me
-🌱 Currently learning AI-based applications and video production. <br/>
-🔭 Working on [Property App Project](https://github.com/jihee00/property-app). <br/>
-📫 Reach me at [jiheecreates@gmail.com](mailto:jiheecreates@gmail.com). <br/>
+I'm a software developer focused on practical web applications and responsive, user-friendly interfaces.
+
+My recent work includes a multilingual corporate website with a custom CMS and a household budgeting application. I enjoy connecting frontend experiences with backend workflows, databases and deployment.
+
+I'm also exploring AI-assisted features for everyday tools, with an emphasis on usability and privacy.
+
+Reach me at [jiheecreates@gmail.com](mailto:jiheecreates@gmail.com).
 
 ## Tech Stack
-![WordPress](https://img.shields.io/badge/-WordPress-333333?style=flat&logo=wordpress&logoColor=white)
-![Wix](https://img.shields.io/badge/-Wix-333333?style=flat&logo=wix&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-333333?style=flat&logo=cplusplus) 
 ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=java) 
 ![Android](https://img.shields.io/badge/-Android-333333?style=flat&logo=android) 
@@ -34,6 +36,8 @@
 ![Heroku](https://img.shields.io/badge/-Heroku-333333?style=flat&logo=heroku) 
 ![Vercel](https://img.shields.io/badge/-Vercel-333333?style=flat&logo=vercel) 
 ![Linux](https://img.shields.io/badge/-Linux-333333?style=flat&logo=linux)
+![WordPress](https://img.shields.io/badge/-WordPress-333333?style=flat&logo=wordpress&logoColor=white)
+![Wix](https://img.shields.io/badge/-Wix-333333?style=flat&logo=wix&logoColor=white)
 
 ## Connect with Me
 [![Portfolio](https://img.shields.io/badge/Portfolio-4CAF50.svg?logo=appveyor&logoColor=white)](https://jihee.net) <br/>
